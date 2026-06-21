@@ -1,0 +1,35 @@
+# TK Navigator — Python dependencies
+# Install with: pip install -r requirements.txt
+#
+# Note: llama-cpp-python is optional (only needed if Ollama is not running)
+#       face_recognition requires cmake + dlib build tools
+
+# Core vision
+opencv-python>=4.9.0
+ultralytics>=8.1.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Depth estimation (MiDaS downloaded via torch.hub at runtime)
+timm>=0.9.0
+
+# Speech
+SpeechRecognition>=3.10.0
+PyAudio>=0.2.13
+
+# TTS
+edge-tts>=6.1.9
+pygame>=2.5.0
+pyttsx3>=2.90
+
+# Face recognition (optional but recommended)
+face-recognition>=1.3.0
+# cmake needed first: pip install cmake, then: pip install dlib
+
+# LLM fallback (only if Ollama is unavailable)
+# llama-cpp-python>=0.2.0
+# huggingface-hub>=0.20.0
+
+# Utilities
+requests>=2.31.0
+numpy>=1.24.0

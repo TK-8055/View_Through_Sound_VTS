@@ -1,0 +1,20 @@
+# Raspberry Pi streamer dependencies — install ONLY on the Pi.
+#
+# The Pi does no AI/ML work — it just captures and streams JPEG frames —
+# so this is intentionally tiny compared to the laptop's requirements.txt.
+#
+# Install with: pip install -r requirements-pi.txt --break-system-packages
+# (Raspberry Pi OS Bookworm+ blocks system-wide pip installs without this
+#  flag; a venv works too if you prefer: python3 -m venv .venv && .venv/bin/pip install -r requirements-pi.txt)
+
+opencv-python-headless>=4.9.0   # headless: no GUI deps needed on the Pi
+numpy>=1.24.0
+
+# Only needed if you're using the official Raspberry Pi Camera Module
+# (CSI ribbon-cable camera) instead of a USB webcam. On Raspberry Pi OS
+# this is usually best installed via apt instead of pip, since it needs
+# system libcamera bindings:
+#     sudo apt install -y python3-picamera2
+# If you do want it via pip in a venv with --system-site-packages, see:
+# https://github.com/raspberrypi/picamera2
+# picamera2
